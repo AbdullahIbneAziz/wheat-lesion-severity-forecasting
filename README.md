@@ -1,14 +1,14 @@
 # Wheat lesion severity forecasting
 
-Forecasting septoria lesion severity on individual wheat leaves 24, 72 and 120 hours
+Forecasting lesion severity on individual wheat leaves 24, 72 and 120 hours
 ahead, from image embeddings, pipeline-measured leaf traits, or both.
 
 The question this repository addresses is whether adding leaf images to an
 established trait-based forecast improves it, and whether any improvement survives
 a change of growing season or sowing batch.
 
-**Short answer:** images help when the model meets an unseen cultivar, and the gain
-does not hold up under a change of year or batch. See
+**Short answer:** images help when the model meets an unseen cultivar and, for the
+TCN, an unseen year, but they hurt under a change of sowing batch. See
 [Results](#results).
 
 ## Data
@@ -72,8 +72,8 @@ severity-stratified breakdowns, are in `results/`.
 
 | Model | MAE (pp) |
 |---|---|
-| TCN late fusion, d=128 | **2.105** |
-| TCN late fusion, d=64 | 2.126 |
+| TCN late fusion, d=128 (3 seeds) | 2.105 |
+| TCN late fusion, d=64 | **2.126** |
 | Δt-SSM late fusion, d=128 | 2.143 |
 | Δt-SSM late fusion, d=64 | 2.158 |
 | TCN traits only, d=64 | 2.245 |
@@ -105,8 +105,9 @@ Against its traits-only control at 72 h, late fusion helps for the TCN under
 leave-year-out (−0.10 pp, CI −0.17 to −0.04) but hurts for the SSM (+0.08 pp,
 CI +0.01 to +0.16), and hurts for both under leave-batch-out (+0.21 pp and +0.14 pp,
 both CIs excluding zero). Both fusion models still beat the trait random forest under
-every split. The conclusion we draw is that the LOCO gain from images is real but
-does not transfer to a shift in season or batch.
+every split. The conclusion we draw is that the gain from images is real under a
+cultivar shift and, for the TCN, a year shift, but does not transfer to a batch
+shift, where traits-only models are safer.
 
 **Physical-time scaling.** The α = 0 ablation is the same architecture with the time
 scaling switched off. Scaling by elapsed time helps under leave-batch-out, where
