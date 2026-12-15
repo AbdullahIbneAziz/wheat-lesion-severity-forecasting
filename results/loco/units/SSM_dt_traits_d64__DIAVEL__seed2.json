@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "genotype=DIAVEL",
+ "seed": 2,
+ "val_mae": 2.535956382751465,
+ "epochs": 29,
+ "n_params": 23880,
+ "alphas": [
+  1.014
+ ],
+ "device": "cuda",
+ "seconds": 2.9
+}

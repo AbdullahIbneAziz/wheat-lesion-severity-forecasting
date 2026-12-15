@@ -1,0 +1,11 @@
+{
+ "model": "TCN_image_d64",
+ "fold": "genotype=TAIFUN",
+ "seed": 2,
+ "val_mae": 2.695148229598999,
+ "epochs": 54,
+ "n_params": 66563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 4.1
+}

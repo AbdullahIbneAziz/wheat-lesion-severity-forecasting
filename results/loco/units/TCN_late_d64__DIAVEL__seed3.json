@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d64",
+ "fold": "genotype=DIAVEL",
+ "seed": 3,
+ "val_mae": 2.316277265548706,
+ "epochs": 47,
+ "n_params": 122563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 6.0
+}

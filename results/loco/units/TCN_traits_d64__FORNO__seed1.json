@@ -1,0 +1,11 @@
+{
+ "model": "TCN_traits_d64",
+ "fold": "genotype=FORNO",
+ "seed": 1,
+ "val_mae": 2.24387788772583,
+ "epochs": 44,
+ "n_params": 43843,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 3.2
+}

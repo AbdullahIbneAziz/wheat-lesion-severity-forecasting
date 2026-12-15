@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d128",
+ "fold": "genotype=OCTET",
+ "seed": 0,
+ "val_mae": 2.4159762859344482,
+ "epochs": 32,
+ "n_params": 271757,
+ "alphas": [
+  1.0034,
+  1.0204
+ ],
+ "device": "cuda",
+ "seconds": 7.4
+}

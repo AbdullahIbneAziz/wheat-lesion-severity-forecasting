@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d64",
+ "fold": "genotype=BORNEO",
+ "seed": 4,
+ "val_mae": 1.8153488636016846,
+ "epochs": 33,
+ "n_params": 122563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 4.8
+}

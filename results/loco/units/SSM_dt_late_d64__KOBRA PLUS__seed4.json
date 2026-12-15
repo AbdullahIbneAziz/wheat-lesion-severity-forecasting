@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d64",
+ "fold": "genotype=KOBRA PLUS",
+ "seed": 4,
+ "val_mae": 2.259136915206909,
+ "epochs": 27,
+ "n_params": 82637,
+ "alphas": [
+  1.0152,
+  1.0216
+ ],
+ "device": "cuda",
+ "seconds": 6.0
+}

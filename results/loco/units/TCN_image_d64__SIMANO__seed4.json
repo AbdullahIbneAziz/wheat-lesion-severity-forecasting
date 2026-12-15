@@ -1,0 +1,11 @@
+{
+ "model": "TCN_image_d64",
+ "fold": "genotype=SIMANO",
+ "seed": 4,
+ "val_mae": 2.124501943588257,
+ "epochs": 31,
+ "n_params": 66563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 2.4
+}

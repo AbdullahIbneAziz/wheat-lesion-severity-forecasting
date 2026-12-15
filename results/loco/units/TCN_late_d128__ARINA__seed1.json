@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d128",
+ "fold": "genotype=ARINA",
+ "seed": 1,
+ "val_mae": 2.224113702774048,
+ "epochs": 43,
+ "n_params": 433539,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 6.7
+}

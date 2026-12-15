@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_image_d64",
+ "fold": "genotype=GULLIVER",
+ "seed": 0,
+ "val_mae": 2.3095932006835938,
+ "epochs": 41,
+ "n_params": 46600,
+ "alphas": [
+  1.0334
+ ],
+ "device": "cuda",
+ "seconds": 4.4
+}

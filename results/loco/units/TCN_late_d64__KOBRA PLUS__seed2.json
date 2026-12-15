@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d64",
+ "fold": "genotype=KOBRA PLUS",
+ "seed": 2,
+ "val_mae": 1.8336782455444336,
+ "epochs": 35,
+ "n_params": 122563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 5.3
+}

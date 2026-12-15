@@ -1,0 +1,11 @@
+{
+ "model": "TCN_traits_d64",
+ "fold": "genotype=ZEBEDEE",
+ "seed": 0,
+ "val_mae": 2.3733408451080322,
+ "epochs": 25,
+ "n_params": 43843,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 2.5
+}

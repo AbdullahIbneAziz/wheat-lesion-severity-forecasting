@@ -1,0 +1,10 @@
+# Install PyTorch first; for an NVIDIA GPU use the matching CUDA index, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# Published results: Python 3.13.14, torch 2.6.0+cu124, numpy 2.5.5, pandas 3.1.2
+torch>=2.4
+numpy>=1.26
+pandas>=2.1
+pillow>=10.0
+requests>=2.31
+pyreadr>=0.5
+jupyter

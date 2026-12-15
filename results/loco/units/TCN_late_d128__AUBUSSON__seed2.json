@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d128",
+ "fold": "genotype=AUBUSSON",
+ "seed": 2,
+ "val_mae": 2.0823559761047363,
+ "epochs": 32,
+ "n_params": 433539,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 4.6
+}

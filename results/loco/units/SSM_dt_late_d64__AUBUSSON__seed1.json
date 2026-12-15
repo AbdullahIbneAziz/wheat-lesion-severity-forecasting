@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d64",
+ "fold": "genotype=AUBUSSON",
+ "seed": 1,
+ "val_mae": 2.1617465019226074,
+ "epochs": 42,
+ "n_params": 82637,
+ "alphas": [
+  1.0088,
+  1.018
+ ],
+ "device": "cuda",
+ "seconds": 8.3
+}

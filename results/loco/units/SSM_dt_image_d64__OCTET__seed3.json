@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_image_d64",
+ "fold": "genotype=OCTET",
+ "seed": 3,
+ "val_mae": 2.4578113555908203,
+ "epochs": 29,
+ "n_params": 46600,
+ "alphas": [
+  1.042
+ ],
+ "device": "cuda",
+ "seconds": 3.3
+}

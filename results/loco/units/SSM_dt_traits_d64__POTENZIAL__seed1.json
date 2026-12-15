@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "genotype=POTENZIAL",
+ "seed": 1,
+ "val_mae": 2.0985565185546875,
+ "epochs": 37,
+ "n_params": 23880,
+ "alphas": [
+  1.0068
+ ],
+ "device": "cuda",
+ "seconds": 3.9
+}

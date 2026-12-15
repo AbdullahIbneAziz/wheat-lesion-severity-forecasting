@@ -1,0 +1,11 @@
+{
+ "model": "TCN_late_d64",
+ "fold": "genotype=GULLIVER",
+ "seed": 1,
+ "val_mae": 2.0848145484924316,
+ "epochs": 34,
+ "n_params": 122563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 4.8
+}

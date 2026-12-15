@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_image_d64",
+ "fold": "genotype=BORNEO",
+ "seed": 1,
+ "val_mae": 2.5288567543029785,
+ "epochs": 30,
+ "n_params": 46600,
+ "alphas": [
+  1.0215
+ ],
+ "device": "cuda",
+ "seconds": 2.9
+}

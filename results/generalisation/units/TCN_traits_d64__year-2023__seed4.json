@@ -1,0 +1,11 @@
+{
+ "model": "TCN_traits_d64",
+ "fold": "year=2023",
+ "seed": 4,
+ "val_mae": 2.151383876800537,
+ "epochs": 31,
+ "n_params": 43843,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 1.7
+}

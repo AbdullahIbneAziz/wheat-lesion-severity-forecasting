@@ -1,0 +1,11 @@
+{
+ "model": "TCN_image_d64",
+ "fold": "genotype=CH CLARO",
+ "seed": 1,
+ "val_mae": 2.3774991035461426,
+ "epochs": 27,
+ "n_params": 66563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 2.1
+}

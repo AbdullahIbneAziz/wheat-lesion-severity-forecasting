@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d128",
+ "fold": "genotype=CH CLARO",
+ "seed": 0,
+ "val_mae": 2.0464210510253906,
+ "epochs": 49,
+ "n_params": 271757,
+ "alphas": [
+  1.0116,
+  1.0144
+ ],
+ "device": "cuda",
+ "seconds": 10.9
+}

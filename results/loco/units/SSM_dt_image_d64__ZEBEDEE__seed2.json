@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_image_d64",
+ "fold": "genotype=ZEBEDEE",
+ "seed": 2,
+ "val_mae": 2.330885887145996,
+ "epochs": 20,
+ "n_params": 46600,
+ "alphas": [
+  1.0209
+ ],
+ "device": "cuda",
+ "seconds": 2.5
+}

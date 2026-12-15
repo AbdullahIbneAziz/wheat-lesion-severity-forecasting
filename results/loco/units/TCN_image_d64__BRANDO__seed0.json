@@ -1,0 +1,11 @@
+{
+ "model": "TCN_image_d64",
+ "fold": "genotype=BRANDO",
+ "seed": 0,
+ "val_mae": 2.323840379714966,
+ "epochs": 39,
+ "n_params": 66563,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 3.2
+}

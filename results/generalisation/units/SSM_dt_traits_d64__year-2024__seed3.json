@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "year=2024",
+ "seed": 3,
+ "val_mae": 2.560241222381592,
+ "epochs": 37,
+ "n_params": 23880,
+ "alphas": [
+  0.9876
+ ],
+ "device": "cuda",
+ "seconds": 2.4
+}

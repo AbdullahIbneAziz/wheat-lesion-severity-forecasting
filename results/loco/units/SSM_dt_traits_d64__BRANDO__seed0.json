@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "genotype=BRANDO",
+ "seed": 0,
+ "val_mae": 2.128344774246216,
+ "epochs": 50,
+ "n_params": 23880,
+ "alphas": [
+  1.0019
+ ],
+ "device": "cuda",
+ "seconds": 5.3
+}

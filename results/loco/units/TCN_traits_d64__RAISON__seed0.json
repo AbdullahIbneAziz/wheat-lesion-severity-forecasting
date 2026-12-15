@@ -1,0 +1,11 @@
+{
+ "model": "TCN_traits_d64",
+ "fold": "genotype=RAISON",
+ "seed": 0,
+ "val_mae": 1.9241372346878052,
+ "epochs": 26,
+ "n_params": 43843,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 2.3
+}

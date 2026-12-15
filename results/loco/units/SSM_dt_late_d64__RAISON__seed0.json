@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d64",
+ "fold": "genotype=RAISON",
+ "seed": 0,
+ "val_mae": 1.9198362827301025,
+ "epochs": 27,
+ "n_params": 82637,
+ "alphas": [
+  0.9958,
+  1.0096
+ ],
+ "device": "cuda",
+ "seconds": 6.1
+}

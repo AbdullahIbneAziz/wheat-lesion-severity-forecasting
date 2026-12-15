@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d128",
+ "fold": "genotype=SIMANO",
+ "seed": 2,
+ "val_mae": 2.108699083328247,
+ "epochs": 32,
+ "n_params": 271757,
+ "alphas": [
+  1.0052,
+  1.0149
+ ],
+ "device": "cuda",
+ "seconds": 7.5
+}

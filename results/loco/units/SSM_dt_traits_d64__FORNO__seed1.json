@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "genotype=FORNO",
+ "seed": 1,
+ "val_mae": 2.3620152473449707,
+ "epochs": 25,
+ "n_params": 23880,
+ "alphas": [
+  1.0032
+ ],
+ "device": "cuda",
+ "seconds": 2.5
+}

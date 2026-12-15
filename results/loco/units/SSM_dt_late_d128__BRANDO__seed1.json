@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d128",
+ "fold": "genotype=BRANDO",
+ "seed": 1,
+ "val_mae": 2.0971908569335938,
+ "epochs": 28,
+ "n_params": 271757,
+ "alphas": [
+  1.0076,
+  1.0091
+ ],
+ "device": "cuda",
+ "seconds": 5.7
+}

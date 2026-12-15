@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: temporary outputs from optional reruns
+crop_work/
+embeddings_smoke/

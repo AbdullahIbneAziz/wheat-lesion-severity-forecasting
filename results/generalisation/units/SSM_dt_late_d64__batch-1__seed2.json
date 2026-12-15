@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d64",
+ "fold": "batch=1",
+ "seed": 2,
+ "val_mae": 2.4805002212524414,
+ "epochs": 44,
+ "n_params": 82637,
+ "alphas": [
+  1.0074,
+  1.0087
+ ],
+ "device": "cuda",
+ "seconds": 5.3
+}

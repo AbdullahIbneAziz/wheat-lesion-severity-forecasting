@@ -1,0 +1,11 @@
+{
+ "model": "TCN_traits_d64",
+ "fold": "batch=2",
+ "seed": 2,
+ "val_mae": 2.180981159210205,
+ "epochs": 26,
+ "n_params": 43843,
+ "alphas": [],
+ "device": "cuda",
+ "seconds": 1.5
+}

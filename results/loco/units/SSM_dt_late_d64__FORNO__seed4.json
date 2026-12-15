@@ -1,0 +1,14 @@
+{
+ "model": "SSM_dt_late_d64",
+ "fold": "genotype=FORNO",
+ "seed": 4,
+ "val_mae": 2.567643880844116,
+ "epochs": 42,
+ "n_params": 82637,
+ "alphas": [
+  1.0086,
+  1.0106
+ ],
+ "device": "cuda",
+ "seconds": 7.7
+}

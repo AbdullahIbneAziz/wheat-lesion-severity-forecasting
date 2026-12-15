@@ -1,0 +1,13 @@
+{
+ "model": "SSM_dt_traits_d64",
+ "fold": "genotype=TAIFUN",
+ "seed": 2,
+ "val_mae": 2.644240140914917,
+ "epochs": 52,
+ "n_params": 23880,
+ "alphas": [
+  1.033
+ ],
+ "device": "cuda",
+ "seconds": 5.4
+}
