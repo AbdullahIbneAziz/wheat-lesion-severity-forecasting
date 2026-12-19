@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata in this file."
+title: "Wheat Lesion Severity Forecasting with Temporal Late Fusion: Cultivar, Year and Batch Generalisation"
+type: software
+authors:
+  - family-names: "Aziz"
+    given-names: "Md Abdullah Ibne"
+    email: "aziz.miraz123@gmail.com"
+    orcid: "https://orcid.org/0009-0002-1904-2860"
+    affiliation: "Department of Computer Science and Engineering, International University of Business Agriculture and Technology, Dhaka, Bangladesh"
+  - family-names: "Siddika"
+    given-names: "Sayma"
+    email: "saymasiddikaswarna@gmail.com"
+  - family-names: "Ahmed"
+    given-names: "Shahriar"
+    email: "shahriar.fahim2000@gmail.com"
+  - family-names: "Hossain"
+    given-names: "Md Moazzem"
+    email: "moazzem258258@gmail.com"
+repository-code: "https://github.com/AbdullahIbneAziz/wheat-lesion-severity-forecasting"
+license: MIT
+keywords:
+  - wheat
+  - lesion severity forecasting
+  - leaf image time series
+  - late fusion
+  - DINOv2
+  - temporal convolutional network
+  - state-space model
+  - conformal prediction
+abstract: "Code for forecasting wheat lesion severity growth at 24, 72 and 120 hours from leaf image time series, using gated late fusion of phenotyping traits and frozen DINOv2 embeddings with TCN and delta-t-scaled SSM models. Includes splits, conformal intervals, and leave-cultivar, year and batch evaluation."
